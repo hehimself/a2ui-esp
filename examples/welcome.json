@@ -1,0 +1,17 @@
+{
+  "version": "1.0",
+  "createSurface": {
+    "surfaceId": "main",
+    "catalogId": "https://a2ui.org/specification/v1_0/catalogs/basic/catalog.json",
+    "components": [
+      {"id":"root","component":"Column","children":["eyebrow","heading","detail","divider","start"]},
+      {"id":"eyebrow","component":"Text","variant":"caption","text":"A2UI ESP"},
+      {"id":"heading","component":"Text","text":"# Ready"},
+      {"id":"detail","component":"Text","text":{"@path":"/status"}},
+      {"id":"divider","component":"Divider"},
+      {"id":"start","component":"Button","child":"start_label","variant":"primary","action":{"event":{"name":"start","context":{}}}},
+      {"id":"start_label","component":"Text","text":"Explore"}
+    ],
+    "dataModel":{"status":"Connect your agent over USB."}
+  }
+}

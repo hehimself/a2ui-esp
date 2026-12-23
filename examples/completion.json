@@ -1,0 +1,15 @@
+{
+  "version": "1.0",
+  "createSurface": {
+    "surfaceId": "main",
+    "catalogId": "https://a2ui.org/specification/v1_0/catalogs/basic/catalog.json",
+    "components": [
+      {"id":"root","component":"Column","children":["icon","heading","detail","button"]},
+      {"id":"icon","component":"Icon","name":"check"},
+      {"id":"heading","component":"Text","text":"## Build finished"},
+      {"id":"detail","component":"Text","text":"All 12 tests passed.\nSample agent result."},
+      {"id":"button","component":"Button","child":"button_label","variant":"primary","action":{"event":{"name":"show_summary","context":{}}}},
+      {"id":"button_label","component":"Text","text":"View summary"}
+    ]
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "version": "1.0",
+  "createSurface": {
+    "surfaceId": "main",
+    "catalogId": "https://a2ui.org/specification/v1_0/catalogs/basic/catalog.json",
+    "components": [
+      {
+        "id": "root",
+        "component": "Column",
+        "children": [
+          "location",
+          "temperature",
+          "detail",
+          "forecast",
+          "refresh"
+        ]
+      },
+      {
+        "id": "location",
+        "component": "Text",
+        "variant": "caption",
+        "text": "Malmo / sample"
+      },
+      {
+        "id": "temperature",
+        "component": "Text",
+        "text": {
+          "@path": "/temperature"
+        }
+      },
+      {
+        "id": "detail",
+        "component": "Text",
+        "text": {
+          "@path": "/detail"
+        }
+      },
+      {
+        "id": "refresh",
+        "component": "Button",
+        "variant": "primary",
+        "child": "refresh_label",
+        "action": {
+          "event": {
+            "name": "refresh",
+            "context": {
+              "city": "Malmo"
+            }
+          }
+        }
+      },
+      {
+        "id": "refresh_label",
+        "component": "Text",
+        "text": "Refresh"
+      },
+      {
+        "id": "forecast",
+        "component": "Card",
+        "child": "forecast_row"
+      },
+      {
+        "id": "forecast_row",
+        "component": "Row",
+        "children": [
+          "high",
+          "low"
+        ]
+      },
+      {
+        "id": "high",
+        "component": "Text",
+        "text": "Hi 9 °C",
+        "variant": "caption"
+      },
+      {
+        "id": "low",
+        "component": "Text",
+        "text": "Lo 4 °C",
+        "variant": "caption"
+      }
+    ],
+    "dataModel": {
+      "temperature": "# 7 °C",
+      "detail": "Cloudy"
+    }
+  }
+}

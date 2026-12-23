@@ -1,0 +1,16 @@
+{
+  "version": "1.0",
+  "createSurface": {
+    "surfaceId": "main",
+    "catalogId": "https://a2ui.org/specification/v1_0/catalogs/basic/catalog.json",
+    "components": [
+      {"id":"root","component":"Column","children":["category","question","choice_a","choice_b"]},
+      {"id":"category","component":"Text","variant":"caption","text":"ESP32 quiz / 1 of 5"},
+      {"id":"question","component":"Text","text":"## Which connection uses the least power?"},
+      {"id":"choice_a","component":"Button","child":"choice_a_label","action":{"event":{"name":"answer","context":{"choice":"wifi"}}}},
+      {"id":"choice_a_label","component":"Text","text":"Wi-Fi"},
+      {"id":"choice_b","component":"Button","child":"choice_b_label","action":{"event":{"name":"answer","context":{"choice":"ble"}}}},
+      {"id":"choice_b_label","component":"Text","text":"Bluetooth LE"}
+    ]
+  }
+}

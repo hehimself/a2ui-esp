@@ -1,0 +1,18 @@
+{
+  "version": "1.0",
+  "createSurface": {
+    "surfaceId":"main",
+    "catalogId":"https://a2ui.org/specification/v1_0/catalogs/basic/catalog.json",
+    "components":[
+      {"id":"root","component":"Column","children":["heading","card","start"]},
+      {"id":"heading","component":"Text","text":"## Your morning"},
+      {"id":"card","component":"Card","child":"schedule"},
+      {"id":"schedule","component":"Column","children":["time","meeting","location"]},
+      {"id":"time","component":"Text","variant":"caption","text":"Next event / sample"},
+      {"id":"meeting","component":"Text","text":"## 09:00"},
+      {"id":"location","component":"Text","text":"Project stand-up"},
+      {"id":"start","component":"Button","variant":"primary","child":"start_label","action":{"event":{"name":"show_agenda","context":{}}}},
+      {"id":"start_label","component":"Text","text":"View agenda"}
+    ]
+  }
+}
